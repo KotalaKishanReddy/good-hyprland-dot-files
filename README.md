@@ -2,6 +2,13 @@
 
 Curated list of 43 hyprland dot files.
 
+## Contents
+
+- [Full Desktop Suites](#full-desktop-suites) (7)
+- [Custom Shells & Widgets](#custom-shells--widgets) (8)
+- [NixOS Rices](#nixos-rices) (4)
+- [Themed & Minimal Rices](#themed--minimal-rices) (24)
+
 ## Full Desktop Suites
 
 <details>
