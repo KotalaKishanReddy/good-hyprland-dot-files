@@ -93,7 +93,7 @@ Great if you want a stable, DE-like daily driver with GUI settings apps, welcome
 <details>
 <summary><a href="https://github.com/tahayvr/omarchist">tahayvr/omarchist</a> — Preview</summary>
 <br>
-<img src="images/tahayvr_omarchist.png" alt="tahayvr/omarchist">
+<img src="images/tahayvr_omarchist.webp" alt="tahayvr/omarchist">
 </details>
 
 <details>
@@ -273,7 +273,7 @@ Strong choice for terminal-friendly users who want a modular XDG structure and l
 <details>
 <summary><a href="https://github.com/0-ss/MacShell">0-ss/MacShell</a> — Preview</summary>
 <br>
-<img src="images/0-ss_MacShell.png" alt="0-ss/MacShell">
+<img src="images/0-ss_MacShell.gif" alt="0-ss/MacShell">
 </details>
 
 <details>
@@ -327,7 +327,7 @@ Strong choice for terminal-friendly users who want a modular XDG structure and l
 <details>
 <summary><a href="https://github.com/eq-desktop/eqsh">eq-desktop/eqsh</a> — Preview</summary>
 <br>
-<img src="images/eq-desktop_eqsh.jpg" alt="eq-desktop/eqsh">
+<img src="images/eq-desktop_eqsh.png" alt="eq-desktop/eqsh">
 </details>
 
 <details>
@@ -479,7 +479,7 @@ Strong choice for terminal-friendly users who want a modular XDG structure and l
 <details>
 <summary><a href="https://github.com/khaneliman/dotfiles">khaneliman/dotfiles</a> — Preview</summary>
 <br>
-<img src="images/khaneliman_dotfiles.jpg" alt="khaneliman/dotfiles">
+<img src="images/khaneliman_dotfiles.png" alt="khaneliman/dotfiles">
 </details>
 
 <details>
@@ -565,7 +565,7 @@ Strong choice for terminal-friendly users who want a modular XDG structure and l
 <details>
 <summary><a href="https://github.com/diinki/linux-retroism">diinki/linux-retroism</a> — Preview</summary>
 <br>
-<img src="images/diinki_linux-retroism.gif" alt="diinki/linux-retroism">
+<img src="images/diinki_linux-retroism.png" alt="diinki/linux-retroism">
 </details>
 
 <details>
@@ -721,7 +721,7 @@ Strong choice for terminal-friendly users who want a modular XDG structure and l
 <details>
 <summary><a href="https://github.com/SeraphimeZelel/rion-ricing">SeraphimeZelel/rion-ricing</a> — Preview</summary>
 <br>
-<img src="images/SeraphimeZelel_rion-ricing.jpg" alt="SeraphimeZelel/rion-ricing">
+<img src="images/SeraphimeZelel_rion-ricing.png" alt="SeraphimeZelel/rion-ricing">
 </details>
 
 <details>
@@ -805,7 +805,7 @@ Strong choice for terminal-friendly users who want a modular XDG structure and l
 <details>
 <summary><a href="https://github.com/0xbbuddha/Nought">0xbbuddha/Nought</a> — Preview</summary>
 <br>
-<img src="images/0xbbuddha_Nought.png" alt="0xbbuddha/Nought">
+<img src="images/0xbbuddha_Nought.jpg" alt="0xbbuddha/Nought">
 </details>
 
 <details>
