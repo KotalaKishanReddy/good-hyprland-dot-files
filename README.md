@@ -1,5 +1,7 @@
 # Good Hyprland Dotfiles [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
+Curated list of 43 hyprland dot files.
+
 ## Full Desktop Suites
 
 <details>
@@ -48,7 +50,141 @@ Uses a unified Quickshell component system and Material You styling for a cohesi
 <img src="images/JaKooLit_Arch-Hyprland.png" alt="JaKooLit/Arch-Hyprland">
 </details>
 
+<details>
+<summary><a href="https://github.com/JaKooLit/Hyprland-Dots">JaKooLit/Hyprland-Dots</a> — Preview</summary>
+<br>
+<img src="images/JaKooLit_Arch-Hyprland.png" alt="JaKooLit/Hyprland-Dots">
+</details>
+
+## Popular Community Dotfiles (200+ Stars)
+
+<details>
+<summary><a href="https://github.com/linuxmobile/hyprland-dots">linuxmobile/hyprland-dots</a> — Preview</summary>
+<br>
+<img src="images/linuxmobile_hyprland-dots.webp" alt="linuxmobile/hyprland-dots">
+</details>
+
+<details>
+<summary><a href="https://github.com/elifouts/Dotfiles">elifouts/Dotfiles</a> — Preview</summary>
+<br>
+<img src="images/elifouts_Dotfiles.gif" alt="elifouts/Dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/linkfrg/dotfiles">linkfrg/dotfiles</a> — Preview</summary>
+<br>
+<img src="images/linkfrg_dotfiles.png" alt="linkfrg/dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/zDyant/HyprNova">zDyant/HyprNova</a> — Preview</summary>
+<br>
+<img src="images/zDyant_HyprNova.png" alt="zDyant/HyprNova">
+</details>
+
+<details>
+<summary><a href="https://github.com/shine-muscatt/dotfiles">shine-muscatt/dotfiles</a> — Preview</summary>
+<br>
+<img src="images/shine-muscatt_dotfiles.png" alt="shine-muscatt/dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/andreumassanet/impasto">andreumassanet/impasto</a> — Preview</summary>
+<br>
+<img src="images/andreumassanet_impasto.jpg" alt="andreumassanet/impasto">
+</details>
+
+<details>
+<summary><a href="https://github.com/ad1822/hyprdots">ad1822/hyprdots</a> — Preview</summary>
+<br>
+<img src="images/ad1822_hyprdots.png" alt="ad1822/hyprdots">
+</details>
+
+<details>
+<summary><a href="https://github.com/EnsixD/Panacea">EnsixD/Panacea</a> — Preview</summary>
+<br>
+<img src="images/EnsixD_Panacea.png" alt="EnsixD/Panacea">
+</details>
+
+<details>
+<summary><a href="https://github.com/LierB/dotfiles">LierB/dotfiles</a> — Preview</summary>
+<br>
+<img src="images/LierB_dotfiles.png" alt="LierB/dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/dhrruvsharma/shell">dhrruvsharma/shell</a> — Preview</summary>
+<br>
+<img src="images/dhrruvsharma_shell.jpg" alt="dhrruvsharma/shell">
+</details>
+
+<details>
+<summary><a href="https://github.com/mel-edo/awesome-setup">mel-edo/awesome-setup</a> — Preview</summary>
+<br>
+<img src="images/mel-edo_awesome-setup.png" alt="mel-edo/awesome-setup">
+</details>
+
+<details>
+<summary><a href="https://github.com/HeinzDev/Hyprland-dotfiles">HeinzDev/Hyprland-dotfiles</a> — Preview</summary>
+<br>
+<img src="images/HeinzDev_Hyprland-dotfiles.png" alt="HeinzDev/Hyprland-dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/hexonide/rumda">hexonide/rumda</a> — Preview</summary>
+<br>
+<img src="images/hexonide_rumda.png" alt="hexonide/rumda">
+</details>
+
+<details>
+<summary><a href="https://github.com/hakuimaku/hakuspace">hakuimaku/hakuspace</a> — Preview</summary>
+<br>
+<img src="images/hakuimaku_hakuspace.webp" alt="hakuimaku/hakuspace">
+</details>
+
+<details>
+<summary><a href="https://github.com/shell-ninja/hyprconf">shell-ninja/hyprconf</a> — Preview</summary>
+<br>
+<img src="images/shell-ninja_hyprconf.png" alt="shell-ninja/hyprconf">
+</details>
+
+<details>
+<summary><a href="https://github.com/saatvik333/hyprland-dotfiles">saatvik333/hyprland-dotfiles</a> — Preview</summary>
+<br>
+<img src="images/saatvik333_hyprland-dotfiles.png" alt="saatvik333/hyprland-dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/greed-d/.dotfiles">greed-d/.dotfiles</a> — Preview</summary>
+<br>
+<img src="images/greed-d_dotfiles.png" alt="greed-d/.dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/cxOrz/dotfiles-hyprland">cxOrz/dotfiles-hyprland</a> — Preview</summary>
+<br>
+<img src="images/cxOrz_dotfiles-hyprland.webp" alt="cxOrz/dotfiles-hyprland">
+</details>
+
 ## Custom Shells & NixOS Rices
+
+<details>
+<summary><a href="https://github.com/fufexan/dotfiles">fufexan/dotfiles</a> — Preview</summary>
+<br>
+<img src="images/fufexan_dotfiles.png" alt="fufexan/dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/coffebar/dotfiles">coffebar/dotfiles</a> — Preview</summary>
+<br>
+<img src="images/coffebar_dotfiles.png" alt="coffebar/dotfiles">
+</details>
+
+<details>
+<summary><a href="https://github.com/notusknot/dotfiles-nix">notusknot/dotfiles-nix</a> — Preview</summary>
+<br>
+<img src="images/notusknot_dotfiles-nix.png" alt="notusknot/dotfiles-nix">
+</details>
 
 <details>
 <summary><a href="https://github.com/Aylur/dotfiles/tree/ags-pre-ts">Aylur/dotfiles (ags-pre-ts)</a> — Preview</summary>
@@ -99,6 +235,12 @@ Uses a unified Quickshell component system and Material You styling for a cohesi
 </details>
 
 ## Themed & Minimal Rices
+
+<details>
+<summary><a href="https://github.com/1amSimp1e/dots">1amSimp1e/dots</a> — Preview</summary>
+<br>
+<img src="images/1amSimp1e_dots.png" alt="1amSimp1e/dots">
+</details>
 
 <details>
 <summary><a href="https://github.com/ilyamiro/hypr-comp">ilyamiro/hypr-comp</a> — Preview</summary>
